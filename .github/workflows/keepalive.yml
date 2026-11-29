@@ -3,7 +3,7 @@ name: Keepalive
 
 on:
   schedule:
-    - cron: "0 0 1 * *"
+    - cron: "18 2 1 * *"
 
 permissions:
   contents: write
