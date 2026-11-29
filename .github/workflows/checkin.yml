@@ -4,8 +4,8 @@ name: Hyperdown Check-in
 on:
   workflow_dispatch:
   schedule:
-    # UTC 00:05 ≈ 北京 08:05
-    - cron: "5 0 * * *"
+    # UTC 01:23 ≈ 北京 09:23
+    - cron: "23 1 * * *"
 
 permissions:
   contents: read
